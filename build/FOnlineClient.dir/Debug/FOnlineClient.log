@@ -1,0 +1,181 @@
+﻿  scriptstring.cpp
+  cfile.cpp
+  FileSystem.cpp
+  DataFile.cpp
+  FileManager.cpp
+  Common.cpp
+  Crypt.cpp
+  Debugger.cpp
+  Exception.cpp
+  IniParser.cpp
+  Log.cpp
+  ScriptPragmas.cpp
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\AngelScript\scriptstring.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\FileManager.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\DatFile\cfile.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\AngelScript\scriptstring.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\AngelScript\scriptstring.cpp)
+F:\VS\FOnline-412\scr\Source\AngelScript\scriptstring.cpp(7,1): warning C4005: assert: изменение макроопределения
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\assert.h(39): message : см. предыдущее определение "assert" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\AngelScript\scriptstring.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Debugger.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\IniParser.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\DataFile.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Common.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Exception.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\FileSystem.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Crypt.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Log.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\IniParser.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\IniParser.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ScriptPragmas.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\FileManager.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\FileManager.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\DatFile\cfile.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\DatFile\cfile.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\DataFile.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\DataFile.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Debugger.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Debugger.cpp)
+  Text.cpp
+  Timer.cpp
+  MsgFiles.cpp
+  3dStuff.cpp
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Common.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Common.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Crypt.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Crypt.cpp)
+  F:\VS\FOnline-412\scr\Source\Common.cpp(13):"Add TARGET_HEX."
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\FileSystem.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\FileSystem.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ScriptPragmas.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ScriptPragmas.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Exception.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Exception.cpp)
+  BufferManager.cpp
+  Client.cpp
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Log.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Log.cpp)
+  ClientInterface.cpp
+F:\VS\FOnline-412\scr\Source\Exception.cpp(157,33): warning C4477: "fprintf": в строке форматирования "%p" требуется аргумент типа "void *", но вариативный аргумент "1" имеет тип "ULONG_PTR"
+F:\VS\FOnline-412\scr\Source\Exception.cpp(159,33): warning C4477: "fprintf": в строке форматирования "%p" требуется аргумент типа "void *", но вариативный аргумент "1" имеет тип "ULONG_PTR"
+F:\VS\FOnline-412\scr\Source\Exception.cpp(161,33): warning C4477: "fprintf": в строке форматирования "%p" требуется аргумент типа "void *", но вариативный аргумент "1" имеет тип "ULONG_PTR"
+F:\VS\FOnline-412\scr\Source\Exception.cpp(163,33): warning C4477: "fprintf": в строке форматирования "%p" требуется аргумент типа "void *", но вариативный аргумент "1" имеет тип "ULONG_PTR"
+F:\VS\FOnline-412\scr\Source\Exception.cpp(169,33): warning C4477: "fprintf": в строке форматирования "%p" требуется аргумент типа "void *", но вариативный аргумент "2" имеет тип "ULONG_PTR"
+F:\VS\FOnline-412\scr\Source\Exception.cpp(320,41): warning C4477: "fprintf": в строке форматирования "%d" требуется аргумент типа "int", но вариативный аргумент "3" имеет тип "DWORD64"
+F:\VS\FOnline-412\scr\Source\Exception.cpp(320,41): message : рекомендуется использовать "%lld" в строке форматирования
+F:\VS\FOnline-412\scr\Source\Exception.cpp(320,41): message : рекомендуется использовать "%I64d" в строке форматирования
+F:\VS\FOnline-412\scr\Source\Exception.cpp(339,59): warning C4474: "fprintf" : для строки формата передано слишком много аргументов
+F:\VS\FOnline-412\scr\Source\Exception.cpp(339,59): message : заполнители и их параметры ожидают переменное число аргументов в количестве 0, но было предоставлено 2
+F:\VS\FOnline-412\scr\Source\Exception.cpp(106,13): warning C4996: 'GetVersionExA': объявлен deprecate
+  ConstantsManager.cpp
+  CraftManager.cpp
+  CritterCl.cpp
+  CritterType.cpp
+  GraphicLoader.cpp
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\MsgFiles.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Timer.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\BufferManager.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Client.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\3dStuff.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\MsgFiles.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\MsgFiles.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Text.cpp)
+  HexManager.cpp
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Timer.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Timer.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\BufferManager.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\BufferManager.cpp)
+  Item.cpp
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ConstantsManager.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\CritterCl.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Client.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Client.cpp)
+  ItemHex.cpp
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\3dStuff.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\3dStuff.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\GraphicLoader.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ClientInterface.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\CritterType.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Text.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Text.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\CraftManager.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ConstantsManager.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ConstantsManager.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\CritterCl.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\CritterCl.cpp)
+  ItemManager.cpp
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\GraphicLoader.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\GraphicLoader.cpp)
+  F:\VS\FOnline-412\scr\Source\3dStuff.cpp(1807):"Release all need stuff."
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ClientInterface.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ClientInterface.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\CritterType.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\CritterType.cpp)
+  Keyboard.cpp
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\CraftManager.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\CraftManager.cpp)
+  ResourceManager.cpp
+  Script.cpp
+  SoundManager.cpp
+  F:\VS\FOnline-412\scr\Source\CritterCl.cpp(678):"Exclude PID_BOTTLE_CAPS."
+  F:\VS\FOnline-412\scr\Source\CritterCl.cpp(1207):"Migrate critter on head text moving in scripts."
+  SpriteManager.cpp
+F:\VS\FOnline-412\scr\Source\Client.cpp(111,5): error C2118: отрицательный индекс
+F:\VS\FOnline-412\scr\Source\Client.cpp(113,5): error C2118: отрицательный индекс
+F:\VS\FOnline-412\scr\Source\Client.cpp(114,5): error C2118: отрицательный индекс
+  F:\VS\FOnline-412\scr\Source\Client.cpp(2425):"Check maximums in PipBoy scrolling."
+F:\VS\FOnline-412\scr\Source\Client.cpp(2505,36): warning C4996: 'inet_addr': Use inet_pton() or InetPton() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+F:\VS\FOnline-412\scr\Source\Client.cpp(2520,35): warning C4996: 'inet_addr': Use inet_pton() or InetPton() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+F:\VS\FOnline-412\scr\Source\Client.cpp(2522,22): warning C4996: 'gethostbyname': Use getaddrinfo() or GetAddrInfoW() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+F:\VS\FOnline-412\scr\Source\Client.cpp(2545,18): warning C4996: 'WSASocketA': Use WSASocketW() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+F:\VS\FOnline-412\scr\Source\Client.cpp(2723,83): warning C4996: 'inet_ntoa': Use inet_ntop() or InetNtop() instead or define _WINSOCK_DEPRECATED_NO_WARNINGS to disable deprecated API warnings
+  F:\VS\FOnline-412\scr\Source\Client.cpp(5350):"Synchronize effects showing."
+  SpriteManagerFont.cpp
+  F:\VS\FOnline-412\scr\Source\Client.cpp(10288):"Implement Item_Animate."
+  F:\VS\FOnline-412\scr\Source\Client.cpp(10296):"Implement Item_GetChild."
+  Sprites.cpp
+F:\VS\FOnline-412\scr\Source\ClientInterface.cpp(3099,70): warning C4566: символ, представленный универсальным именем символа "\u00E2", невозможно представить в текущей кодовой странице (1251)
+F:\VS\FOnline-412\scr\Source\ClientInterface.cpp(3099,70): warning C4566: символ, представленный универсальным именем символа "\u02D8", невозможно представить в текущей кодовой странице (1251)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\HexManager.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Item.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ItemHex.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ItemManager.cpp)
+  StdAfx.cpp
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Item.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Item.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\HexManager.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\HexManager.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ItemManager.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ItemManager.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ItemHex.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ItemHex.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\SoundManager.cpp)
+  MainClient.cpp
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\SpriteManager.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Script.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\SoundManager.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\SoundManager.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\SpriteManager.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\SpriteManager.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ResourceManager.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Script.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Script.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Keyboard.cpp)
+  F:\VS\FOnline-412\scr\Source\Script.cpp(405):"Client crashed here, disable finishing until fix angelscript."
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ResourceManager.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ResourceManager.cpp)
+  F:\VS\FOnline-412\scr\Source\SpriteManager.cpp(4081):"Add 3d auto scaling."
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Keyboard.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Keyboard.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\SpriteManagerFont.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Sprites.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\SpriteManagerFont.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\SpriteManagerFont.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Sprites.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Sprites.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\StdAfx.cpp)
+C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\include\strstream(23,24): warning C4996: 'std::_Header_strstream': warning STL4005: <strstream> is deprecated in C++17. You can define _SILENCE_CXX17_STRSTREAM_DEPRECATION_WARNING or _SILENCE_ALL_CXX17_DEPRECATION_WARNINGS to acknowledge that you have received this warning. (компилируется исходный файл F:\VS\FOnline-412\scr\Source\MainClient.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\StdAfx.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\StdAfx.cpp)
+F:\VS\FOnline-412\scr\Source\PthreadWnd/pthread.h(307,17): error C2011: timespec: переопределение типа "struct" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\MainClient.cpp)
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.19041.0\ucrt\time.h(43): message : см. объявление "timespec" (компилируется исходный файл F:\VS\FOnline-412\scr\Source\MainClient.cpp)

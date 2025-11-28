@@ -1,0 +1,126 @@
+﻿  Building Custom Rule F:/VS/FOnline-412/scr/CMakeLists.txt
+  as_atomic.cpp
+  as_builder.cpp
+  as_bytecode.cpp
+  as_callfunc.cpp
+  as_callfunc_x64_gcc.cpp
+  as_callfunc_x64_msvc.cpp
+  as_callfunc_x86.cpp
+  as_compiler.cpp
+  as_configgroup.cpp
+  as_context.cpp
+  as_datatype.cpp
+  as_gc.cpp
+  as_generic.cpp
+  as_globalproperty.cpp
+  as_memory.cpp
+  as_module.cpp
+  as_objecttype.cpp
+  as_outputbuffer.cpp
+  as_parser.cpp
+  as_restore.cpp
+  as_scriptcode.cpp
+  as_scriptengine.cpp
+  as_scriptfunction.cpp
+  as_scriptnode.cpp
+  as_scriptobject.cpp
+  as_string.cpp
+  as_string_util.cpp
+  as_thread.cpp
+  as_tokenizer.cpp
+  as_typeinfo.cpp
+  as_variablescope.cpp
+  preprocessor.cpp
+  scriptany.cpp
+  scriptarray.cpp
+  scriptdictionary.cpp
+  scriptfile.cpp
+  scriptmath.cpp
+  scriptstring.cpp
+  cfile.cpp
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\DatFile\cfile.cpp)
+  unlzss.cpp
+  FileSystem.cpp
+  DataFile.cpp
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\FileSystem.cpp)
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\DataFile.cpp)
+F:\VS\FOnline-412\scr\Source\AngelScript\scriptstring.h(48,1): warning C4267: аргумент: преобразование из "size_t" в "uint"; возможна потеря данных (компилируется исходный файл F:\VS\FOnline-412\scr\Source\AngelScript\scriptdictionary.cpp)
+F:\VS\FOnline-412\scr\Source\AngelScript\scriptstring.h(53,1): warning C4267: аргумент: преобразование из "size_t" в "uint"; возможна потеря данных (компилируется исходный файл F:\VS\FOnline-412\scr\Source\AngelScript\scriptdictionary.cpp)
+F:\VS\FOnline-412\scr\Source\AngelScript\scriptstring.h(77,42): warning C4267: return: преобразование из "size_t" в "uint"; возможна потеря данных (компилируется исходный файл F:\VS\FOnline-412\scr\Source\AngelScript\scriptdictionary.cpp)
+F:\VS\FOnline-412\scr\Source\AngelScript\scriptstring.h(78,42): warning C4267: return: преобразование из "size_t" в "uint"; возможна потеря данных (компилируется исходный файл F:\VS\FOnline-412\scr\Source\AngelScript\scriptdictionary.cpp)
+  FileManager.cpp
+  Common.cpp
+  Crypt.cpp
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Common.cpp)
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Crypt.cpp)
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\FileManager.cpp)
+  Debugger.cpp
+  Exception.cpp
+  IniParser.cpp
+F:\VS\FOnline-412\scr\Source\AngelScript\scriptstring.h(48,1): warning C4267: аргумент: преобразование из "size_t" в "uint"; возможна потеря данных (компилируется исходный файл F:\VS\FOnline-412\scr\Source\AngelScript\scriptfile.cpp)
+F:\VS\FOnline-412\scr\Source\AngelScript\scriptstring.h(53,1): warning C4267: аргумент: преобразование из "size_t" в "uint"; возможна потеря данных (компилируется исходный файл F:\VS\FOnline-412\scr\Source\AngelScript\scriptfile.cpp)
+F:\VS\FOnline-412\scr\Source\AngelScript\scriptstring.h(77,42): warning C4267: return: преобразование из "size_t" в "uint"; возможна потеря данных (компилируется исходный файл F:\VS\FOnline-412\scr\Source\AngelScript\scriptfile.cpp)
+F:\VS\FOnline-412\scr\Source\AngelScript\scriptstring.h(78,42): warning C4267: return: преобразование из "size_t" в "uint"; возможна потеря данных (компилируется исходный файл F:\VS\FOnline-412\scr\Source\AngelScript\scriptfile.cpp)
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Exception.cpp)
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Debugger.cpp)
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\IniParser.cpp)
+  Log.cpp
+  ScriptPragmas.cpp
+  Text.cpp
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Text.cpp)
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Log.cpp)
+  Timer.cpp
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Timer.cpp)
+  MsgFiles.cpp
+  3dStuff.cpp
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\MsgFiles.cpp)
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\3dStuff.cpp)
+F:\VS\FOnline-412\scr\Source\AngelScript\scriptstring.h(48,1): warning C4267: аргумент: преобразование из "size_t" в "uint"; возможна потеря данных (компилируется исходный файл F:\VS\FOnline-412\scr\Source\AngelScript\scriptstring.cpp)
+F:\VS\FOnline-412\scr\Source\AngelScript\scriptstring.h(53,1): warning C4267: аргумент: преобразование из "size_t" в "uint"; возможна потеря данных (компилируется исходный файл F:\VS\FOnline-412\scr\Source\AngelScript\scriptstring.cpp)
+F:\VS\FOnline-412\scr\Source\AngelScript\scriptstring.h(77,42): warning C4267: return: преобразование из "size_t" в "uint"; возможна потеря данных (компилируется исходный файл F:\VS\FOnline-412\scr\Source\AngelScript\scriptstring.cpp)
+F:\VS\FOnline-412\scr\Source\AngelScript\scriptstring.h(78,42): warning C4267: return: преобразование из "size_t" в "uint"; возможна потеря данных (компилируется исходный файл F:\VS\FOnline-412\scr\Source\AngelScript\scriptstring.cpp)
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\AngelScript\scriptstring.cpp)
+  BufferManager.cpp
+  Client.cpp
+  ClientInterface.cpp
+  ConstantsManager.cpp
+  CraftManager.cpp
+  CritterCl.cpp
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ConstantsManager.cpp)
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ClientInterface.cpp)
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\CritterCl.cpp)
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Client.cpp)
+  CritterType.cpp
+  GraphicLoader.cpp
+  HexManager.cpp
+  Item.cpp
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\BufferManager.cpp)
+  ItemHex.cpp
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Item.cpp)
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\GraphicLoader.cpp)
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\HexManager.cpp)
+  ItemManager.cpp
+  Keyboard.cpp
+  ResourceManager.cpp
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ItemHex.cpp)
+  Script.cpp
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ItemManager.cpp)
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Keyboard.cpp)
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ResourceManager.cpp)
+  SoundManager.cpp
+  SpriteManager.cpp
+  SpriteManagerFont.cpp
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\CraftManager.cpp)
+  Sprites.cpp
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Script.cpp)
+  StdAfx.cpp
+  MainClient.cpp
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\CritterType.cpp)
+  acmstrm.cpp
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\SoundManager.cpp)
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\Sprites.cpp)
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\MainClient.cpp)
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\SpriteManagerFont.cpp)
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\StdAfx.cpp)
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\SpriteManager.cpp)
+F:\VS\FOnline-412\scr\Source\PlatformSpecific.h(60,1): fatal error C1189: #error:  "X64 CPU not supported for now." (компилируется исходный файл F:\VS\FOnline-412\scr\Source\ScriptPragmas.cpp)
